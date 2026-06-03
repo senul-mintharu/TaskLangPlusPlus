@@ -1,0 +1,7 @@
+# Compiler-generated outputs (Flex & Bison)
+lex.yy.c
+parser.tab.c
+parser.tab.h
+
+# Compiled binary executable
+tasklang
